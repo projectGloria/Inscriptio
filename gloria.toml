@@ -1,6 +1,6 @@
 id = "Inscriptio"
 name = "Inscriptio"
-version = "0.4.2"
+version = "0.4.3"
 main_exe = "inscriptio.exe"
 icon = "Inscriptio.ico"
 accent = "#3ecf8e"
