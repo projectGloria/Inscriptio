@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   check:
-    uses: projectGloria/GloriaSetup/.github/workflows/app-check.yml@main
+    uses: projectGloria/GloriaSetup/.github/workflows/app-check.yml@v0
 
   build:
     needs: check
@@ -58,7 +58,7 @@ jobs:
 
   release:
     needs: [check, build]
-    uses: projectGloria/GloriaSetup/.github/workflows/app-release.yml@main
+    uses: projectGloria/GloriaSetup/.github/workflows/app-release.yml@v0
     permissions:
       contents: write
     with:
