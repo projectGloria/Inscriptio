@@ -1,7 +1,7 @@
 id = "Inscriptio"
 name = "Inscriptio"
 version = "0.4.3"
-main_exe = "inscriptio.exe"
+main_exe = "Inscriptio.exe"
 icon = "Inscriptio.ico"
 accent = "#3ecf8e"
 description = "Remove tracking parameters from copied links."

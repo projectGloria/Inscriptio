@@ -48,7 +48,7 @@ jobs:
           cargo test --release --locked
           cargo build --release --locked
           New-Item -ItemType Directory -Path stage -Force | Out-Null
-          Copy-Item -LiteralPath target/release/inscriptio.exe -Destination stage/
+          Copy-Item -LiteralPath target/release/Inscriptio.exe -Destination stage/
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:

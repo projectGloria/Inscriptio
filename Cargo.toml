@@ -17,3 +17,7 @@ strip = true
 
 [build-dependencies]
 embed-resource = "3.0.12"
+
+[[bin]]
+name = "Inscriptio"
+path = "src/main.rs"
